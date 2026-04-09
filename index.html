@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اختيار الملابس الذكي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🤖 مساعد اختيار الملابس بالذكاء الاصطناعي</h1>
+</header>
+
+<main>
+  <!-- الطقس -->
+  <section class="weather">
+    <label>أدخل مدينتك:</label>
+    <input type="text" id="cityInput" placeholder="مثال: الرباط">
+    <button id="getWeather">تحقق من الطقس</button>
+  </section>
+
+  <!-- عرض الستيلات الأساسية -->
+  <section class="outfit">
+    <h2>ستايلات مقترحة</h2>
+    <div id="outfitList"></div>
+  </section>
+
+  <!-- الكاميرا / رفع الصور -->
+  <section class="camera">
+    <h2>📸 تصوير ملابسك أو رفع صورة</h2>
+    <video id="video" width="320" height="240" autoplay></video>
+    <button id="snapBtn">تصوير</button>
+    <input type="file" id="uploadImg" accept="image/*">
+    <canvas id="canvas" width="320" height="240"></canvas>
+  </section>
+
+  <!-- اقتراح AI -->
+  <section class="aiOutfit">
+    <h2>اقتراح الذكاء الاصطناعي 🧑‍🎨</h2>
+    <img id="aiImage" src="" alt="اقتراح اللبس">
+    <div id="aiStyles"></div>
+    <button id="tryAnother">تجربة ستايل آخر</button>
+  </section>
+
+  <!-- أعجابي / لا يعجبني -->
+  <section class="feedback">
+    <button id="likeBtn">❤️ عجبني</button>
+    <button id="dislikeBtn">💔 لا يعجبني</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

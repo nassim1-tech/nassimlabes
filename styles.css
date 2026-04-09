@@ -1,0 +1,163 @@
+/* عام */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #f0f4f8, #d9e2ec);
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* الهيدر */
+header {
+  background: linear-gradient(to right, #ff6f61, #ff8a75);
+  color: white;
+  padding: 30px 0;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  font-size: 2em;
+  font-weight: bold;
+}
+
+/* الأقسام */
+main section {
+  background: white;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 25px;
+  max-width: 950px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+main section:hover {
+  transform: translateY(-5px);
+}
+
+/* الأزرار */
+button {
+  cursor: pointer;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  margin: 10px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 1.1em;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff8a75;
+  transform: scale(1.1);
+}
+
+/* المدخلات */
+input {
+  padding: 14px;
+  margin: 10px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  width: 220px;
+  text-align: center;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* عرض الستيلات */
+#outfitList, #aiStyles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.outfitCard, .aiCard {
+  background: #fff;
+  border-radius: 25px;
+  padding: 20px;
+  width: 180px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.outfitCard:hover, .aiCard:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+}
+
+/* فيديو وCanvas */
+video, canvas, #aiImage {
+  margin-top: 15px;
+  border-radius: 20px;
+  max-width: 90%;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+video:hover, canvas:hover, #aiImage:hover {
+  transform: scale(1.05);
+}
+
+/* زر Like/Dislike */
+.feedback button {
+  width: 160px;
+  font-size: 1.2em;
+}
+
+/* العناوين */
+h2 {
+  font-size: 1.6em;
+  color: #ff6f61;
+  margin-bottom: 15px;
+}
+
+/* نصوص AI */
+#aiStyles p {
+  font-size: 1.1em;
+  color: #555;
+  margin-top: 10px;
+  font-weight: 500;
+}
+@media (max-width: 1024px) {
+  main section {
+    padding: 20px;
+    margin: 20px auto;
+  }
+  
+  .outfitCard, .aiCard {
+    width: 160px;
+    padding: 15px;
+  }
+
+  video, canvas, #aiImage {
+    max-width: 90%;
+  }
+
+  button, input {
+    width: 90%;
+    font-size: 1em;
+  }
+}
+
+@media (max-width: 768px) {
+  main section {
+    padding: 15px;
+    margin: 15px auto;
+  }
+
+  .outfitCard, .aiCard {
+    width: 140px;
+    padding: 12px;
+  }
+
+  video, canvas, #aiImage {
+    max-width: 100%;
+  }
+
+  button, input {
+    width: 95%;
+    font-size: 0.95em;
+  }
+}
